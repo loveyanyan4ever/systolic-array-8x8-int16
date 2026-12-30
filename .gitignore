@@ -1,0 +1,8 @@
+/.Xil/
+/build/
+/vivado/*
+!/vivado/sa8.xpr
+__pycache__/
+*.jou
+*.backup.log
+*.zip
